@@ -8,6 +8,17 @@
 // normalizar a miniscula la frase y la palabra ? si o no lo se
 // comprobar si la palabra existe en la frase ? ????
 
-export function wordExist(sentence, word) {
-    return sentence.toLowerCase().includes(word.toLowerCase());
+import { describe, it, expect } from "vitest";
+
+function containsEnglish(text) {
+  return text.toLowerCase().includes("english");
 }
+
+describe("containsEnglish", () => {
+  it("detects English correctly", () => {
+    expect(containsEnglish("abcEnglishdef")).toBe(true);
+    expect(containsEnglish("abcnEglishsef")).toBe(false);
+    expect(containsEnglish("eNglisH")).toBe(true);
+    expect(containsEnglish("hola")).toBe(false);
+  });
+});
