@@ -17,4 +17,18 @@
       "sass": "sass ./src/sass/styles.scss ./src/css/styles.css",
       "sass-w": "sass --watch ./src/sass/styles.scss ./src/css/styles.css"
     }
+    
+    "scripts": {
+    "test": "vitest run",
+    "test-w": "vitest",
+    "test-cover": "vitest run --coverage",
+    "sass": "sass ./src/sass/styles.scss ./src/css/styles.css",
+    "sass-w": "sass --watch ./src/sass/styles.scss ./src/css/styles.css"
+  },
+  "devDependencies": {
+    "sass": "^1.99.0",
+    "vitest": "^4.1.4"
+  }
+}
+
   }
